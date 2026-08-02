@@ -3,7 +3,7 @@ import { MapPin, Clock, Navigation, Phone } from 'lucide-react';
 import { SectionHeading } from './SmileMark';
 
 export default function LocationSection({ t }) {
-  const addressQuery = encodeURIComponent('8JWQ+XR8, Manikya Nagar, Bhopal Ganj, Bhilwara, Rajasthan 311001');
+  const addressQuery = encodeURIComponent('2nd Floor, Shree Complex, Pur Road, Near Fountain Circle, Bhilwara, Rajasthan – 311001');
   const mapsEmbedSrc = `https://www.google.com/maps?q=${addressQuery}&output=embed`;
   const mapsDirectionsLink = `https://www.google.com/maps/dir/?api=1&destination=${addressQuery}`;
 
@@ -24,7 +24,7 @@ export default function LocationSection({ t }) {
           {/* Map Embed Card */}
           <div className="rounded-3xl overflow-hidden shadow-lg border-2 border-[#EEF2EE] h-[340px] sm:h-[420px] bg-[#EEF2EE] relative">
             <iframe
-              title="Agrawal Dental Clinic Location"
+              title="Smilecraft Dental Studio Location"
               src={mapsEmbedSrc}
               className="w-full h-full border-0"
               loading="lazy"
@@ -89,7 +89,7 @@ export default function LocationSection({ t }) {
               </a>
 
               <a
-                href="tel:+919829245292"
+                href="tel:+919876543210"
                 className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-bold text-sm border-2 border-[#0F3D3E] text-[#0F3D3E] bg-white hover:bg-[#0F3D3E] hover:text-white transition-all hover:-translate-y-0.5"
               >
                 <Phone size={18} />

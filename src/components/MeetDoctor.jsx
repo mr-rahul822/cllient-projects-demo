@@ -1,8 +1,10 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Quote, GraduationCap, Award, CheckCircle2 } from 'lucide-react';
 import { SectionHeading } from './SmileMark';
 
 export default function MeetDoctor({ t }) {
+  const [imgError, setImgError] = useState(false);
+
   return (
     <section id="doctor" className="py-16 sm:py-24 px-5 sm:px-8 lg:px-10 bg-[#E7F3EF]">
       <div className="max-w-7xl mx-auto">
@@ -12,14 +14,36 @@ export default function MeetDoctor({ t }) {
         />
         
         <div className="grid lg:grid-cols-[340px_1fr] gap-12 items-start">
-          {/* Left Column: Doctor Monogram Seal Portrait */}
+          {/* Left Column: Doctor Photo Portrait */}
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left">
-            <div className="relative w-64 h-64 sm:w-72 sm:h-72 mb-6">
-              <div className="absolute inset-0 rounded-full border-2 border-dashed border-[#0F3D3E]/40 animate-spin-slow" />
-              <div className="absolute inset-3 rounded-full flex items-center justify-center shadow-2xl bg-[#0F3D3E]">
-                <span className="text-6xl font-extrabold font-display italic text-white tracking-tighter">
-                  PA
-                </span>
+            <div className="relative w-64 h-64 sm:w-72 sm:h-72 mb-6 group">
+              {/* Outer Decorative Ring */}
+              <div className="absolute -inset-2 rounded-3xl bg-[#0F3D3E]/20 blur-md group-hover:bg-[#D64550]/30 transition-all duration-300" />
+              
+              {/* Photo Container */}
+              <div className="relative w-full h-full rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-[#0F3D3E]">
+                {!imgError ? (
+                  <img
+                    src="/dr-priya-rathore.png"
+                    alt="Dr. Priya Rathore — Smilecraft Dental Studio"
+                    onError={() => setImgError(true)}
+                    className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  />
+                ) : (
+                  /* Fallback Seal if image ever fails to load */
+                  <div className="w-full h-full flex flex-col items-center justify-center bg-[#0F3D3E] text-white">
+                    <span className="text-6xl font-extrabold font-display italic tracking-tighter">
+                      PR
+                    </span>
+                  </div>
+                )}
+                
+                {/* Floating Monogram Badge Overlay */}
+                <div className="absolute bottom-3 right-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full shadow-lg border border-[#CFE8E0]">
+                  <span className="text-xs font-extrabold font-display italic text-[#0F3D3E]">
+                    PR
+                  </span>
+                </div>
               </div>
             </div>
             

@@ -100,14 +100,14 @@ export default function Footer({ t }) {
           <ul className="space-y-3">
             <li className="flex items-center gap-2.5 text-sm font-semibold text-[#E7F3EF]">
               <Phone size={15} className="text-[#D64550]" />
-              <a href="tel:+919829245292" className="hover:text-white">
-                +91 98292 45292
+              <a href="tel:+919876543210" className="hover:text-white">
+                +91 98765 43210
               </a>
             </li>
             <li className="flex items-center gap-2.5 text-sm font-semibold text-[#E7F3EF]">
               <MessageCircle size={15} className="text-[#25D366]" />
               <a
-                href="https://wa.me/919829245292"
+                href="https://wa.me/919876543210"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-white"

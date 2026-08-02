@@ -81,7 +81,7 @@ export default function Header({ lang, setLang, t }) {
           </button>
 
           <a
-            href="tel:+919829245292"
+            href="tel:+919876543210"
             className="flex items-center gap-2 text-sm font-bold px-4 py-2.5 rounded-full border-2 border-[#0F3D3E] bg-white hover:bg-[#0F3D3E] hover:text-white transition-all hover:-translate-y-0.5 shadow-sm"
             style={{ color: '#0F3D3E' }}
           >
@@ -137,12 +137,12 @@ export default function Header({ lang, setLang, t }) {
           ))}
           <div className="flex flex-col gap-3 mt-4">
             <a
-              href="tel:+919829245292"
+              href="tel:+919876543210"
               onClick={closeMenu}
               className="w-full text-center py-3 rounded-full font-bold text-sm border-2 border-[#0F3D3E] bg-white"
               style={{ color: '#0F3D3E' }}
             >
-              📞 {t.nav.call} (+91 98292 45292)
+              📞 {t.nav.call} (+91 98765 43210)
             </a>
             <a
               href="#booking"

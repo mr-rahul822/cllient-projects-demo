@@ -25,9 +25,9 @@ export default function App() {
   useEffect(() => {
     // Dynamic page title update based on current language
     if (lang === 'hi') {
-      document.title = "अग्रवाल डेंटल क्लिनिक | भीलवाड़ा में डेंटल सर्जन";
+      document.title = "स्माइलक्राफ्ट डेंटल स्टूडियो | भीलवाड़ा में डेंटल सर्जन";
     } else {
-      document.title = "Agrawal Dental Clinic | Dentist in Bhilwara";
+      document.title = "Smilecraft Dental Studio | Dentist in Bhilwara";
     }
   }, [lang]);
 

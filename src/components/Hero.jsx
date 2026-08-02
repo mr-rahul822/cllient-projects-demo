@@ -3,7 +3,7 @@ import { Calendar, MessageCircle, Clock, Users, Star, Zap } from 'lucide-react';
 import SmileMark, { Eyebrow } from './SmileMark';
 
 export default function Hero({ t }) {
-  const whatsappUrl = `https://wa.me/919829245292?text=${encodeURIComponent('Hi Dr. Pratik Agrawal! I would like to inquire about dental treatment at Agrawal Dental Clinic.')}`;
+  const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent('Hi Smilecraft Dental Studio! I would like to inquire about dental treatments.')}`;
 
   return (
     <section id="home" className="relative overflow-hidden px-5 sm:px-8 lg:px-10 pt-14 pb-10 sm:pt-20 sm:pb-16 bg-[#F7F8F6]">
@@ -69,10 +69,10 @@ export default function Hero({ t }) {
           <div className="relative z-10 w-[210px] h-[210px] sm:w-[260px] sm:h-[260px] rounded-3xl bg-white flex flex-col items-center justify-center shadow-2xl border-2 border-[#CFE8E0] p-5 text-center">
             <SmileMark size={92} />
             <p className="mt-4 font-display font-extrabold text-base sm:text-lg leading-snug" style={{ color: '#0F3D3E' }}>
-              Agrawal Dental Clinic
+              Smilecraft Dental Studio
             </p>
             <p className="text-xs font-mono font-bold mt-1.5 bg-[#FBE6E4] px-3 py-1 rounded-full" style={{ color: '#D64550' }}>
-              Dr. Pratik Agrawal, BDS
+              Dr. Priya Rathore, BDS, MDS
             </p>
           </div>
 

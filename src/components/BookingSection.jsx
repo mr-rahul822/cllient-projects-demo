@@ -90,15 +90,15 @@ export default function BookingSection({ t, lang }) {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Dr. Pratik Agrawal! I would like to confirm my appointment:\n\n🏥 Clinic: Agrawal Dental Clinic, Bhilwara\n🩺 Service: ${selectedService}\n📅 Date: ${days[selectedDay]?.full}\n⏰ Time: ${selectedSlot}\n👤 Name: ${patientName}\n📞 Phone: ${patientPhone}${notes ? `\n📝 Notes: ${notes}` : ''}`
+    `Hi Smilecraft Dental Studio! I'd like to confirm my appointment:\n\n🏥 Studio: Smilecraft Dental Studio, Bhilwara\n🩺 Service: ${selectedService}\n📅 Date: ${days[selectedDay]?.full}\n⏰ Time: ${selectedSlot}\n👤 Name: ${patientName}\n📞 Phone: ${patientPhone}${notes ? `\n📝 Notes: ${notes}` : ''}`
   );
 
-  const whatsappLink = `https://wa.me/919829245292?text=${whatsappMessage}`;
+  const whatsappLink = `https://wa.me/919876543210?text=${whatsappMessage}`;
 
   // Get local bookings backup
   const getStoredBookings = () => {
     try {
-      return JSON.parse(localStorage.getItem('agrawal_clinic_bookings') || '[]');
+      return JSON.parse(localStorage.getItem('smilecraft_clinic_bookings') || '[]');
     } catch (e) {
       return [];
     }
@@ -315,7 +315,7 @@ export default function BookingSection({ t, lang }) {
                 <div className="flex items-center gap-2">
                   <FileText className="text-[#0F3D3E]" size={22} />
                   <h3 className="font-bold text-lg font-display" style={{ color: '#0F3D3E' }}>
-                    Dr. Agrawal — Booking Logs
+                    Smilecraft Doctor Log
                   </h3>
                 </div>
                 <button
